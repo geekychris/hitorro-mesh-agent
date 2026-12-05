@@ -1,0 +1,4 @@
+stack: maven-library
+commands:
+  setup: mvn -B -s settings.xml -Dmaven.repo.local=$PWD/.mvn-repo dependency:go-offline
+  verify: mvn -B -s settings.xml -Dmaven.repo.local=$PWD/.mvn-repo verify
